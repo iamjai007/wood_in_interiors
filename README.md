@@ -1,139 +1,95 @@
-# Wood In Interiors Showcase
+# Wood In Interiors
 
-The "Pixel-Perfect" Master Prompt
-Context: You are a Senior Frontend Developer and UI/UX Designer. I need you to build a responsive, single-page application for an interior design firm called "Wood In Interiors".
+A responsive single-page website and interior project cost calculator for Wood In Interiors. The application presents the company's design and quality standards while helping customers estimate costs for wardrobes, lofts, kitchens, and TV units in real time.
 
-Assets:
+## Features
 
-Logo: [Upload your image_1372a2.png here]
+- Responsive homepage with a premium interior design visual style
+- Mobile-friendly navigation
+- Interactive 2BHK and 3BHK project calculator
+- Live wardrobe, bedroom loft, kitchen, and TV unit estimates
+- Sticky quotation summary with itemized square footage and pricing
+- Quality promise and materials overview
+- Clear calls to action for exploring services and calculating project costs
 
-Reference Style: [Upload the design image I generated for you here]
+## Project Calculator
 
-1. Visual Style & Theme (Strict Adherence):
+The calculator uses fixed room measurements and rates to provide an instant estimate:
 
-Color Palette:
+- Bedroom wardrobe: length × 7 ft at ₹899 per sq. ft.
+- Bedroom loft: length × 3 ft at ₹599 per sq. ft.
+- Kitchen base unit: length × 2.5 ft at ₹1,099 per sq. ft.
+- Kitchen middle unit: length × 2 ft at ₹999 per sq. ft.
+- Kitchen loft: length × 3 ft at ₹799 per sq. ft.
+- TV unit: entered area at the configured project rate
 
-Primary: Dark Navy/Charcoal (Backgrounds for header/footer) - Hex: #1f2937
+The quotation summary updates automatically when the customer changes an input.
 
-Accent: Warm Wood/Gold (Buttons, Highlights) - Hex: #d97706 or #b45309
+> Estimates are for initial planning and may vary based on the final design, materials, measurements, and project requirements.
 
-Background: Clean White/Off-White for the main content area.
+## Technology Stack
 
-Typography: Modern Sans-Serif (Inter or Roboto). Clean, readable, and professional.
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- Radix UI and shadcn/ui components
+- React Router
 
-UI Vibe: Premium, trustworthy, "Glassmorphism" effect on the Quote Summary card.
+## Getting Started
 
-2. Section Breakdown:
+### Prerequisites
 
-A. Header (Navbar):
+- Node.js 18 or later
+- npm
 
-Logo on the Left ("Wood In Interiors").
+### Installation
 
-Navigation Links: Home, Services, Calculator, Contact.
+```bash
+npm install
+```
 
-Mobile-responsive hamburger menu.
+### Development
 
-B. Hero Section:
-
-Background: High-quality image of a wooden interior living room (use a placeholder image from Unsplash).
-
-Headline: "Crafting Your Dream Space with Wood."
-
-Sub-headline: "We Think Like You."
-
-CTA Button: Large, Gold color, text: "Calculate Your Project Cost".
-
-C. The "Self-Quote" Calculator (The Core Feature):
-
-Layout: Use a Two-Column Layout (Desktop).
-
-Left Column: Input Forms (Clean, spacious inputs).
-
-Right Column: "Sticky" Live Quote Summary (Looks like a digital receipt/invoice).
-
-Step 1: Home Type: Toggle buttons for 2BHK vs 3BHK.
-
-Step 2: Bedroom Inputs:
-
-Ask: "Wardrobe Length (ft)".
-
-Backend Logic: Auto-calculate Wardrobe Area (Length × 7ft height) and Loft Area (Length × 3ft height).
-
-Step 3: Kitchen Inputs:
-
-Ask: "Kitchen Length (ft)".
-
-Backend Logic:
-
-Base Unit Area = Length × 2.5ft.
-
-Middle Unit Area = Length × 2ft.
-
-Loft Area = Length × 3ft.
-
-Step 4: TV Unit: Simple input for Sq Ft area.
-
-D. The "Live Receipt" (Right Column):
-
-This must update in real-time as the user types.
-
-Format: A table showing Item | Sq Ft | Rate | Cost.
-
-Rates (Hardcoded):
-
-Bedroom Loft: ₹599/sft
-
-Bedroom Wardrobe: ₹899/sft
-
-Kitchen Base: ₹1099/sft
-
-Kitchen Middle: ₹999/sft
-
-Kitchen Loft: ₹799/sft
-
-Total: Display a large Grand Total at the bottom of the card.
-
-E. "Quality Promise" Section (Marketing):
-
-Use a dark background with Gold icons/text.
-
-Display these points as a grid of features:
-
-"Branded Plywood (18mm/19mm) Only"
-
-"Fresh Pine Wood & Black Board Doors"
-
-"1mm Designer Laminates (Latest Collection)"
-
-"1.5mm Acrylics (Premium Finish)"
-
-"Expert Mimicry: We recreate designs from Pinterest/Instagram perfectly."
-
-3. Technical Requirements:
-
-Use React and Tailwind CSS.
-
-Ensure the calculator logic is bug-free.
-
-The "Quote Summary" should follow the user as they scroll down the form (position: sticky).
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/003bd98e-0a8c-4add-b130-ab50da51ec03).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
 npm run dev
 ```
+
+Open the local URL shown by Vite, typically `http://localhost:8080`.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+Preview the production build with:
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+- `npm run dev` — start the development server
+- `npm run build` — create a production build
+- `npm run build:dev` — create a development-mode build
+- `npm run lint` — run ESLint
+- `npm run preview` — preview the production build locally
+
+## Project Structure
+
+```text
+src/
+├── components/  # Reusable interface components
+├── pages/       # Application pages
+├── hooks/       # Custom React hooks
+├── lib/         # Shared utilities
+└── assets/      # Images and static resources
+```
+
+## Lovable
+
+This project was created with [Lovable](https://lovable.dev). Continue editing it in the [Lovable project editor](https://lovable.dev/projects/003bd98e-0a8c-4add-b130-ab50da51ec03).
+
+Changes made in Lovable can be committed to this repository and synchronized back to the Lovable project.
